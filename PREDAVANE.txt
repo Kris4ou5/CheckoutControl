@@ -1,7 +1,7 @@
-Имена и клас:
-GitHub хранилище (URL):
-Pull Request (URL):
-Име на branch:
-Брой успешни тестови случая:
-Брой неуспешни тестови случая:
-Кратко описание на поправената грешка:
+Имена и клас:Кристофор ИВанон 12г
+GitHub хранилище (URL):https://github.com/Kris4ou5/CheckoutControl
+Pull Request (URL):https://github.com/Kris4ou5/CheckoutControl/pull/1
+Име на branch:checkout-tests
+Брой успешни тестови случая:7
+Брой неуспешни тестови случая:0
+Кратко описание на поправената грешка:IsFreeDelivery не връщаше true  при покупка на стойност 100.
