@@ -62,6 +62,19 @@ public class CheckoutServiceTests
         discountMock.Verify(x => x.GetDiscount("SAVE10"),Times.Once());
     }
 
+
+
     // 4) Verify / Times.Once за SAVE10
     // 5) Verify / Times.Never за празен промокод
+    [Test]
+    public void GetDiscount_ReturnsCorrectPromo()
+    {
+        var discountMock = new Mock<IDiscountService>();
+        var checkout = new CheckoutService(discountMock.Object);
+
+        decimal finalprice = checkout.CalculateFinalPrice(80m, "");
+
+        Assert.That(finalprice, Is.EqualTo(80m));
+        discountMock.Verify(x => x.GetDiscount(It.IsAny<string>()), Times.Never);
+    }
 }
