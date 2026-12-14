@@ -59,6 +59,7 @@ public class CheckoutServiceTests
 
         decimal finalPrice = checkout.CalculateFinalPrice(80, "SAVE10");
         Assert.That(finalPrice, Is.EqualTo(70m));
+        discountMock.Verify(x => x.GetDiscount("SAVE10"),Times.Once());
     }
 
     // 4) Verify / Times.Once за SAVE10
